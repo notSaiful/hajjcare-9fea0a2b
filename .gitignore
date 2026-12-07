@@ -1,0 +1,14 @@
+# device-sync defaults
+node_modules/
+.next/
+.venv/
+venv/
+__pycache__/
+.env
+.env.*
+!.env.example
+.vercel/
+.DS_Store
+*.log
+.turbo/
+.cache/

@@ -45,7 +45,7 @@ type DayOneVideo = {
   videoId: string;
 };
 
-type TrainingCopy = Record<
+export type TrainingCopy = Record<
   | "day"
   | "minutes"
   | "revision"
@@ -868,7 +868,7 @@ Object.assign(trainingCopy, {
   }),
 });
 
-const getTrainingCopy = (language: Language) => trainingCopy[language] || en;
+export const getTrainingCopy = (language: Language) => trainingCopy[language] || en;
 
 const DailySession = ({
   lesson,

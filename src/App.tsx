@@ -10,7 +10,6 @@ import { ErrorBoundary } from "@/components/ErrorBoundary";
 import { InspectorOnlyRoute } from "@/components/InspectorOnlyRoute";
 import { AdminOnlyRoute } from "@/components/AdminOnlyRoute";
 import { StaffOnlyRoute } from "@/components/StaffOnlyRoute";
-import DailyHajjTrainingPage from "./pages/DailyHajjTrainingPage";
 import LandingPage from "./pages/LandingPage";
 
 // Handle dynamic import failures (stale cache, network issues)
@@ -132,6 +131,7 @@ const NoticeDetailPage = lazy(() => import("./pages/NoticeDetailPage"));
 const AdminNoticesPage = lazy(() => import("./pages/AdminNoticesPage"));
 const AdminMissionDirectoryPage = lazy(() => import("./pages/AdminMissionDirectoryPage"));
 const AdminTrainingVideosPage = lazy(() => import("./pages/AdminTrainingVideosPage"));
+const AdminHajjClassroomPage = lazy(() => import("./pages/AdminHajjClassroomPage"));
 const HajjTrainingRegistrationsAdminPage = lazy(() => import("./pages/HajjTrainingRegistrationsAdminPage"));
 const AdminControlPanelPage = lazy(() => import("./pages/AdminControlPanelPage"));
 const InspectorGroupManagePage = lazy(() => import("./pages/InspectorGroupManagePage"));
@@ -149,6 +149,7 @@ const MinaMaktabDetailPage = lazy(() => import("./pages/MinaMaktabDetailPage"));
 const ReturnToCampPage = lazy(() => import("./pages/ReturnToCampPage"));
 const SaudiSimUpdatePage = lazy(() => import("./pages/SaudiSimUpdatePage"));
 const HajjTrainingVideosPage = lazy(() => import("./pages/HajjTrainingVideosPage"));
+const HajjClassroomPage = lazy(() => import("./pages/HajjClassroomPage"));
 const ChangelogPage = lazy(() => import("./pages/ChangelogPage"));
 const ZiyaratGuidePage = lazy(() => import("./pages/ZiyaratGuidePage"));
 
@@ -216,7 +217,8 @@ function AppContent() {
       <Route path="/telecom" element={<TelecomGuidePage />} />
       <Route path="/saudi-sim-update" element={<SaudiSimUpdatePage />} />
       <Route path="/hajj-training-videos" element={<HajjTrainingVideosPage />} />
-      <Route path="/daily-hajj-training" element={<DailyHajjTrainingPage />} />
+      <Route path="/daily-hajj-training" element={<HajjClassroomPage />} />
+      <Route path="/classroom" element={<HajjClassroomPage />} />
       <Route path="/grievances" element={<GrievancesPage />} />
       <Route path="/contacts" element={<ContactNumbersPage />} />
       <Route path="/haj-directory" element={<HajMissionDirectoryPage />} />
@@ -297,6 +299,7 @@ function AppContent() {
       <Route path="/admin/notices" element={<AdminOnlyRoute><AdminNoticesPage /></AdminOnlyRoute>} />
       <Route path="/admin/mission-directory" element={<AdminOnlyRoute><AdminMissionDirectoryPage /></AdminOnlyRoute>} />
       <Route path="/admin/training-videos" element={<AdminOnlyRoute><AdminTrainingVideosPage /></AdminOnlyRoute>} />
+      <Route path="/admin/hajj-classroom" element={<AdminOnlyRoute><AdminHajjClassroomPage /></AdminOnlyRoute>} />
       <Route path="/admin/hajj-training-registrations" element={<AdminOnlyRoute><HajjTrainingRegistrationsAdminPage /></AdminOnlyRoute>} />
 
       <Route path="/free-umrah" element={<FreeUmrahApplyPage />} />
